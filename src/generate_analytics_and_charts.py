@@ -371,7 +371,10 @@ def build_interactive_html_dashboard(df: pd.DataFrame) -> None:
     <h1>IT Help-Desk SLA & Service Operations Dashboard</h1>
     <p>HCLTech Enterprise ITSM Portfolio Project • Python ETL + Oracle SQL Star Schema + Power BI Parity</p>
   </div>
-  <div class="badge">5,020 Valid Tickets • 20/20 Audit Verified</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+    <div class="badge">5,020 Valid Tickets • 20/20 Audit Verified</div>
+    <a href="https://github.com/Adarshyadav23032007/Help-Desk-Ticket-Analysis-Project" target="_blank" style="background:#fff;color:#0F2942;text-decoration:none;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;">GitHub Repo &amp; SQL/Python Code ↗</a>
+  </div>
 </header>
 
 <div class="container">
@@ -553,6 +556,7 @@ render();
 </html>
 """
     (REPORTS_DIR / "interactive_sla_dashboard.html").write_text(html, encoding="utf-8")
+    (PROJECT_ROOT / "index.html").write_text(html, encoding="utf-8")
 
 
 def main() -> None:
