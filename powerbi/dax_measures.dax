@@ -1,0 +1,86 @@
+-- ============================================================================
+-- dax_measures.dax
+-- Power BI Semantic Model Measures for IT Help-Desk SLA Dashboard
+-- ============================================================================
+
+Total Valid Tickets =
+COUNTROWS(fact_tickets)
+
+Closed Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_open_backlog] = 0
+)
+
+Open Backlog Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_open_backlog] = 1
+)
+
+Closed Rate % =
+DIVIDE([Closed Tickets], [Total Valid Tickets], 0)
+
+Avg Calendar MTTR (Hrs) =
+CALCULATE(
+    AVERAGE(fact_tickets[calendar_resolution_hrs]),
+    fact_tickets[is_open_backlog] = 0
+)
+
+Avg Business MTTR (Hrs) =
+CALCULATE(
+    AVERAGE(fact_tickets[business_resolution_hrs]),
+    fact_tickets[is_open_backlog] = 0
+)
+
+Avg Effective SLA (Hrs) =
+CALCULATE(
+    AVERAGE(fact_tickets[effective_sla_hrs]),
+    fact_tickets[is_open_backlog] = 0
+)
+
+SLA Breached Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_open_backlog] = 0,
+    fact_tickets[is_sla_breached] = 1
+)
+
+SLA Breach Rate % =
+DIVIDE([SLA Breached Tickets], [Closed Tickets], 0)
+
+SLA Compliance Rate % =
+1 - [SLA Breach Rate %]
+
+Reopened Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_reopened] = 1
+)
+
+Reopen Rate % =
+DIVIDE([Reopened Tickets], [Total Valid Tickets], 0)
+
+L1 FCR Rate % =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(fact_tickets),
+        fact_tickets[is_open_backlog] = 0,
+        fact_tickets[fcr_flag] = 1
+    ),
+    [Closed Tickets],
+    0
+)
+
+Avg CSAT Score =
+CALCULATE(
+    AVERAGE(fact_tickets[csat_score]),
+    NOT(ISBLANK(fact_tickets[csat_score]))
+)
+
+Aged 15+ Days Open Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_open_backlog] = 1,
+    fact_tickets[backlog_aging_bucket] = "15+ Days"
+)

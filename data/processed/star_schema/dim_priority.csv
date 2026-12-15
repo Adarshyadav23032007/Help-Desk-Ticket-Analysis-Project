@@ -1,0 +1,5 @@
+priority_key,priority_code,priority_label,sla_target_hrs,clock_type,severity_rank
+1,P1,P1 - Critical,4.0,24x7,1
+2,P2,P2 - High,8.0,Business Hours,2
+3,P3,P3 - Medium,24.0,Business Hours,3
+4,P4,P4 - Low,48.0,Business Hours,4

@@ -1,0 +1,24 @@
+{
+  "name": "HCLTech Enterprise ITSM Theme",
+  "dataColors": [
+    "#1F4E78",
+    "#0072CE",
+    "#00A3A1",
+    "#D97706",
+    "#DC2626",
+    "#475569",
+    "#0EA5E9",
+    "#10B981"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#0F172A",
+  "tableAccent": "#0072CE",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }]
+      }
+    }
+  }
+}

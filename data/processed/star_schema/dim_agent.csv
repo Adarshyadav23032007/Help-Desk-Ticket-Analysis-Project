@@ -1,0 +1,13 @@
+agent_key,agent_id,agent_name,support_tier,assignment_group,shift_window
+1,AG-101,Aarav Sharma,L1,Service Desk L1,Day (09-18)
+2,AG-102,Priya Nair,L1,Service Desk L1,Day (09-18)
+3,AG-103,Rohan Verma,L1,Service Desk L1,Evening (14-23)
+4,AG-104,Sneha Iyer,L1,Service Desk L1,Day (09-18)
+5,AG-105,Vikram Joshi,L1,Service Desk L1,Night (22-07)
+6,AG-201,Ananya Gupta,L2,Network & Cloud L2,Day (09-18)
+7,AG-202,Karthik Reddy,L2,IAM & Workplace L2,Day (09-18)
+8,AG-203,Meera Krishnan,L2,App Support L2,Evening (14-23)
+9,AG-204,Daniel Brooks,L2,Network & Cloud L2,US Shift
+10,AG-301,Siddharth Rao,L3,Infra Engineering L3,Day (09-18)
+11,AG-302,Elena Weber,L3,Database & ERP L3,EMEA Shift
+12,AG-303,Rajesh Kulkarni,L3,Cloud SRE L3,On-Call 24x7

@@ -1,0 +1,45 @@
+{
+  "parity_status": "PASSED",
+  "headline_reconciled": {
+    "total_valid_tickets": 5020,
+    "closed_tickets": 4783,
+    "open_backlog_tickets": 237,
+    "reopen_rate_pct": 9.6,
+    "avg_calendar_mttr_hrs": 32.1,
+    "avg_business_mttr_hrs": 8.29,
+    "avg_effective_sla_hrs": 8.66,
+    "sla_breached_tickets": 425,
+    "sla_breach_pct": 8.89,
+    "avg_csat_score": 4.29
+  },
+  "priority_reconciled": [
+    {
+      "priority_code": "P1",
+      "total_tickets": 256,
+      "closed_tickets": 247,
+      "avg_eff_sla_hrs": 4.65,
+      "breach_rate_pct": 35.22
+    },
+    {
+      "priority_code": "P2",
+      "total_tickets": 897,
+      "closed_tickets": 851,
+      "avg_eff_sla_hrs": 3.53,
+      "breach_rate_pct": 18.92
+    },
+    {
+      "priority_code": "P3",
+      "total_tickets": 2598,
+      "closed_tickets": 2470,
+      "avg_eff_sla_hrs": 8.69,
+      "breach_rate_pct": 6.76
+    },
+    {
+      "priority_code": "P4",
+      "total_tickets": 1269,
+      "closed_tickets": 1215,
+      "avg_eff_sla_hrs": 13.02,
+      "breach_rate_pct": 0.82
+    }
+  ]
+}

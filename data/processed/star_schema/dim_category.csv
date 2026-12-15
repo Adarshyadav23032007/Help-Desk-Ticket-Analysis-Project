@@ -1,0 +1,14 @@
+category_key,category,sub_category,service_line
+1,Access & IAM,Active Directory / SSO / MFA,Cybersecurity & IAM
+2,Cloud & Virtualization,Azure / AWS VM & Storage,Cloud Native Services
+3,Database & Middleware,Oracle DB / SQL / Tomcat,Data & Platforms
+4,Email & Collaboration,Microsoft 365 / Teams / Outlook,Digital Workplace
+5,Enterprise Apps (SAP/ERP),SAP S/4HANA & Finance Module,Application Support
+6,Hardware & Endpoint,Laptop / OS / BitLocker,Digital Workplace
+7,Network & VPN,Cisco VPN / Remote Access,Infrastructure Services
+8,Uncategorized,General / Unassigned,Application Support
+9,Uncategorized,General / Unassigned,Cloud Native Services
+10,Uncategorized,General / Unassigned,Cybersecurity & IAM
+11,Uncategorized,General / Unassigned,Infrastructure Services
+12,Uncategorized,General / Unassigned,Data & Platforms
+13,Uncategorized,General / Unassigned,Digital Workplace
